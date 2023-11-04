@@ -1,0 +1,2 @@
+Para diseñar la comunicación y funcionamiento de los microcontroladores se utilizó la plataforma web TinkerCad, una herramienta de simulación que permite crear y probar circuitos electrónicos de manera virtual. Es una herramienta valiosa para el diseño y prototipado rápido, especialmente en etapas iniciales de desarrollo, ya que permite identificar posibles problemas antes de implementar el sistema en hardware real.
+
